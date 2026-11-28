@@ -231,11 +231,11 @@ docs/Requirements_Checklist.md
 
 ### Submit on GitHub
 
-The project repository has been created at **[harshithchowdharymusunuru-boop/amazon-india-sales-dashboard](https://github.com/harshithchowdharymusunuru-boop/amazon-india-sales-dashboard)**. GitHub displays its visibility as **Public**.
+The complete project is published in the **Public** repository **[harshithchowdharymusunuru-boop/amazon-india-sales-dashboard](https://github.com/harshithchowdharymusunuru-boop/amazon-india-sales-dashboard)**. All **32 project files** were verified against the publication manifest, with no missing files, extra files, or content mismatches. Access without signing in was confirmed. The GitHub notebook preview rendered its tables and all five saved chart images.
 
-The [submission guide](docs/Submission_Guidelines.pdf) requires the repository's **main URL**. Upload the complete project contents while retaining the folder structure, check the uploaded files, and verify that the main page opens without signing in. Do not upload the local `.venv` environment. Submit the repository's main URL on the LMS, rather than the ZIP, a single file, or a cloud-drive link.
+The repository records the project in **multiple meaningful actual commits**. The working `.xlsx` companion is included alongside the primary `.py` code and companion `.ipynb` to address the guide's Excel/Power BI working-file requirement. The local `.venv` environment is excluded.
 
-**Current status:** repository creation and its Public visibility setting are complete. Uploading the full project, checking the uploaded files, independently confirming access without signing in, and LMS submission remain pending. The guide also asks for meaningful commits as work progresses; do not fabricate development history or mark that requirement complete without actual commits. The working `.xlsx` companion is included alongside the primary `.py` code and companion `.ipynb` to address the guide's Excel/Power BI working-file requirement.
+**Submission status:** project upload and repository verification are complete. **LMS submission remains pending and has not been performed.** The [submission guide](docs/Submission_Guidelines.pdf) requires the repository's **main URL**. Submit that URL on the LMS, rather than the ZIP, a single file, or a cloud-drive link. Read and understand the calculations, findings, and recommendations before presenting the project.
 
 ## 9. Limitations
 
