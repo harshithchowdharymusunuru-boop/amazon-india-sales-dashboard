@@ -1,0 +1,14 @@
+Column,Meaning
+Order_ID,Unique order identifier; one row per order in this file.
+Order_Date,Original order-date text in YYYY-MM-DD format; preserved.
+Category,Product category supplied in the source.
+Product,Product name supplied in the source.
+Quantity,"Units ordered on the order, including unsuccessful statuses."
+Unit_Price_INR,"Recorded price per unit, in Indian rupees."
+Discount_Pct,Discount as a fraction: 0.25 means 25%.
+Total_Sales_INR,"Discounted recorded order value, including all statuses."
+Profit_INR,Source profit; no independent cost breakdown is provided.
+Payment_Method,"Recorded payment method, not proof of collection."
+Fulfillment,"Amazon (FBA), Merchant (FBM), or Seller Flex."
+Order_Status,"Delivered, Shipped, Returned, or Cancelled snapshot status."
+Ship_State,Shipping state/territory label provided in the workbook.
