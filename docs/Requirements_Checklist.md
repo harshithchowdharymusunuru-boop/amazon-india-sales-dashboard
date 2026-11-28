@@ -88,18 +88,18 @@ The PNG and PDF retain the default full-data view. Run `python amazon_sales_anal
 
 ## 4. GitHub and LMS submission status
 
-Repository: **[harshithchowdharymusunuru-boop/amazon-india-sales-dashboard](https://github.com/harshithchowdharymusunuru-boop/amazon-india-sales-dashboard)**. Repository creation succeeded, and GitHub displays **Public** visibility. Only the completed setup steps are checked below; the remaining publication and submission checks are still pending.
+Repository: **[harshithchowdharymusunuru-boop/amazon-india-sales-dashboard](https://github.com/harshithchowdharymusunuru-boop/amazon-india-sales-dashboard)**. The repository is **Public** and contains all **32 project files**. Uploaded contents matched the publication manifest, access without signing in was confirmed, and the GitHub notebook preview rendered the tables and five saved chart images. The repository contains multiple meaningful actual commits. LMS submission has not been performed.
 
 - [x] Create the correct GitHub repository.
 - [x] Confirm that the repository visibility setting is **Public**.
-- [ ] Upload/commit the complete project contents while preserving the documented folder structure.
-- [ ] Check that every file opens or downloads correctly from the repository.
-- [ ] Open the main repository URL without signing in and confirm public access.
-- [ ] Confirm that the genuine development history meets the guide's multiple-commit expectation; do not fabricate a history.
+- [x] Upload/commit the complete project contents while preserving the documented folder structure.
+- [x] Verify all 32 uploaded files against the publication manifest, with no missing, extra, or mismatched files.
+- [x] Open the main repository URL without signing in and confirm public access.
+- [x] Record the project in multiple meaningful actual commits.
 - [ ] Read and understand the Python analysis and companion notebook's calculations, findings, and recommendations before presenting the work.
 - [ ] Submit the repository's **main URL** on the LMS.
 
-The guide accepts the repository link, not a ZIP, a single-file URL, or a OneDrive/Google Drive link. A downloadable project ZIP is a delivery convenience for transferring the completed files; it does not itself complete the GitHub or LMS submission.
+The guide accepts the repository link, not a ZIP, a single-file URL, or a OneDrive/Google Drive link. GitHub publication and verification are complete; the learner's LMS submission remains pending.
 
 ## 5. Marking areas addressed
 
