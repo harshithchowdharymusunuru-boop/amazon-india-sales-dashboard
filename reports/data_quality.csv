@@ -1,0 +1,13 @@
+Check,Passed,Detail
+Missing source cells,True,0
+Blank text values,True,0
+Exact duplicate rows,True,0
+Duplicate order IDs,True,0
+Date parsing,True,0 invalid dates
+Numeric parsing,True,0 invalid numeric values
+Positive whole quantities,True,Quantity > 0 and integer
+Positive unit prices,True,Unit price > 0
+Discount range,True,0 <= discount <= 1
+Known status labels,True,"Cancelled, Delivered, Returned, Shipped"
+Sales calculation,True,"Round(quantity × price × (1 - discount), 2)"
+Original date text preserved,True,Original order and source date column unchanged

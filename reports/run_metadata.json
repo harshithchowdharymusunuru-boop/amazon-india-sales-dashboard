@@ -1,0 +1,16 @@
+{
+  "source_file": "Amazon_Sales_Data_India.xlsx",
+  "source_sha256": "3a96bee1154336d797fbb78df4737a047c1827b1a13fb71798e71df63255a0f9",
+  "source_rows": 10000,
+  "source_columns": 13,
+  "source_start": "2024-01-01",
+  "source_end": "2026-08-30",
+  "first_original_date": "2024-04-12",
+  "last_original_date": "2025-08-10",
+  "whitespace_values_changed": 0,
+  "rows_removed": 0,
+  "scope_label": "All orders; all dates and dimensions",
+  "scope_start": "2024-01-01",
+  "scope_end": "2026-08-30",
+  "selected_orders": 10000
+}

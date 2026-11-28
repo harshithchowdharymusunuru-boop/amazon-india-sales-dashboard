@@ -1,0 +1,36 @@
+Check,Passed,Detail
+Total_Sales_INR: independent Decimal total,True,Source total 155789893.89
+Profit_INR: independent Decimal total,True,Source total 33167008.49
+One row per distinct order,True,"10,000 rows"
+category: sales reconciliation,True,Grouped sales equal source total
+category: profit reconciliation,True,Grouped profit equals source total
+category: orders reconciliation,True,Grouped distinct orders partition all orders
+category: units reconciliation,True,Grouped units equal source total
+product: sales reconciliation,True,Grouped sales equal source total
+product: profit reconciliation,True,Grouped profit equals source total
+product: orders reconciliation,True,Grouped distinct orders partition all orders
+product: units reconciliation,True,Grouped units equal source total
+payment: sales reconciliation,True,Grouped sales equal source total
+payment: profit reconciliation,True,Grouped profit equals source total
+payment: orders reconciliation,True,Grouped distinct orders partition all orders
+payment: units reconciliation,True,Grouped units equal source total
+fulfillment: sales reconciliation,True,Grouped sales equal source total
+fulfillment: profit reconciliation,True,Grouped profit equals source total
+fulfillment: orders reconciliation,True,Grouped distinct orders partition all orders
+fulfillment: units reconciliation,True,Grouped units equal source total
+state: sales reconciliation,True,Grouped sales equal source total
+state: profit reconciliation,True,Grouped profit equals source total
+state: orders reconciliation,True,Grouped distinct orders partition all orders
+state: units reconciliation,True,Grouped units equal source total
+status: sales reconciliation,True,Grouped sales equal source total
+status: profit reconciliation,True,Grouped profit equals source total
+status: orders reconciliation,True,Grouped distinct orders partition all orders
+status: units reconciliation,True,Grouped units equal source total
+monthly: sales reconciliation,True,Grouped sales equal source total
+monthly: profit reconciliation,True,Grouped profit equals source total
+monthly: orders reconciliation,True,Grouped distinct orders partition all orders
+monthly: units reconciliation,True,Grouped units equal source total
+Recorded = active + excluded value,True,No double subtraction of failed statuses
+Category filter recomputes KPI,True,Apparel & Fashion
+Date and state filters combine,True,Maharashtra during 2025
+Source bytes unchanged,True,3a96bee1154336d797fbb78df4737a047c1827b1a13fb71798e71df63255a0f9
